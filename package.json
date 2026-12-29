@@ -1,0 +1,12 @@
+{
+  "name": "vbzzz-game-miniapp",
+  "version": "1.0.0",
+  "description": "VBZzz Game SMM Telegram Mini App + khqrpay.site Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
